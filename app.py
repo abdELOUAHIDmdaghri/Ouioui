@@ -89,7 +89,7 @@ if gdrive_url and st.button("🚀 Start Intelligent Scan"):
     try:
         # Step 1: Download
         add_log("Connecting to Google Drive...")
-        gdown.download(url=gdrive_url, output=zip_path, quiet=False, fuzzy=True)
+        gdown.download(url=gdrive_url, output=zip_path, quiet=False)
         add_log("Successfully downloaded 'fuelreadings.zip'.")
         
         # Step 2: Unzip
