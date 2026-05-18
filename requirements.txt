@@ -2,3 +2,4 @@ streamlit
 opencv-python-headless
 google-cloud-vision
 pandas
+gdown
